@@ -16,5 +16,8 @@ source venv/bin/activate
 install requirements.txt
 pip install -r /home/ubuntu/django-aws_cicd/requirements.txt
 
+
+py manage.py migrate
+py manage.py makemigrations
 # run server
 screen -d -m python3 manage.py runserver 0:8000
